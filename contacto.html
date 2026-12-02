@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Joystick Academy para resolver dudas y recibir información sobre nuestros cursos de desarrollo de videojuegos.">
+  <title>Contacto | Joystick Academy</title>
+  <link rel="icon" href="img/logo-joystick.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Joystick Academy, ir a la portada"><img class="brand__logo" src="img/logo-joystick.svg" alt="Logotipo de Joystick Academy" width="52" height="52"><span class="brand__name">JOYSTICK<span>ACADEMY</span></span></a>
+      <nav class="main-nav" aria-label="Navegación principal"><a class="main-nav__link" href="index.html">Inicio</a><a class="main-nav__link" href="index.html#cursos">Cursos</a><a class="main-nav__link" href="index.html#horarios">Horarios</a><a class="button button--small" href="contacto.html" aria-current="page">Contactar <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="contact-hero container" aria-labelledby="contact-title"><span class="kicker">CONTACTO / JOYSTICK ACADEMY</span><h1 id="contact-title">Hablemos de tu <span class="gradient-text">próximo juego.</span></h1><p>¿Tienes dudas sobre los cursos, los horarios o cómo matricularte? Completa el formulario para contactar con la academia. Los campos marcados con * son obligatorios.</p></section>
+
+    <div class="contact-layout container">
+      <section class="form-card" aria-label="Formulario de contacto">
+        <!-- Formulario de demostración: para un envío real es necesario configurar un servidor o servicio de formularios. -->
+        <form id="contact-form" action="contacto.html" method="post" enctype="multipart/form-data">
+          <fieldset class="form-section">
+            <legend class="form-section__title"><span class="form-section__number">01</span> Datos personales</legend>
+            <div class="form-grid">
+              <div class="form-field"><label for="nombre">Nombre <span class="required">*</span></label><input type="text" id="nombre" name="nombre" autocomplete="given-name" placeholder="Escribe tu nombre" required autofocus></div>
+              <div class="form-field"><label for="apellidos">Apellidos <span class="required">*</span></label><input type="text" id="apellidos" name="apellidos" autocomplete="family-name" placeholder="Escribe tus apellidos" required></div>
+              <div class="form-field form-field--full"><label for="nacimiento">Fecha de nacimiento</label><input type="date" id="nacimiento" name="fecha_nacimiento" autocomplete="bday"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend class="form-section__title"><span class="form-section__number">02</span> Datos de contacto</legend>
+            <div class="form-grid">
+              <div class="form-field"><label for="email">Correo electrónico <span class="required">*</span></label><input type="email" id="email" name="email" autocomplete="email" placeholder="nombre@ejemplo.com" required></div>
+              <div class="form-field"><label for="telefono">Número de teléfono</label><input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+34 600 000 000"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend class="form-section__title"><span class="form-section__number">03</span> Motivo de contacto</legend>
+            <div class="form-grid">
+              <div class="form-field form-field--full"><label for="motivo">¿En qué podemos ayudarte?</label><select id="motivo" name="motivo"><option value="" selected>Selecciona un motivo</option><option value="informacion">Información sobre cursos</option><option value="matricula">Matrícula y precios</option><option value="horarios">Horarios y disponibilidad</option><option value="visita">Visitar la academia</option><option value="otro">Otro</option></select></div>
+              <div class="form-field form-field--full"><label for="areas">Cursos o áreas de interés</label><p class="field-hint" id="ayuda-areas">Puedes seleccionar varios cursos. En ordenador, mantén pulsada Ctrl (Windows/Linux) o Cmd (Mac); en móvil, utiliza el selector del dispositivo.</p><select id="areas" name="areas_interes[]" multiple size="6" aria-describedby="ayuda-areas"><option value="csharp">Programación con C#</option><option value="unity">Desarrollo con Unity</option><option value="arte">Arte digital y 3D</option><option value="niveles">Diseño de niveles</option><option value="unreal">Unreal Engine</option><option value="narrativa">Narrativa interactiva</option></select></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section" id="preferencias-finales">
+            <legend class="form-section__title"><span class="form-section__number">04</span> Preferencias y observaciones</legend>
+            <div class="form-field"><span class="group-label" id="preferencias-titulo">Preferencias adicionales</span><div class="checkbox-group" role="group" aria-labelledby="preferencias-titulo"><label class="check-option"><input type="checkbox" name="preferencias[]" value="nuevos_cursos"><span>Recibir información sobre nuevos cursos</span></label><label class="check-option"><input type="checkbox" name="preferencias[]" value="ofertas"><span>Recibir publicidad y ofertas</span></label><label class="check-option"><input type="checkbox" name="preferencias[]" value="boletin"><span>Suscribirme al boletín mensual</span></label></div></div>
+            <div class="form-field"><label for="observaciones">Observaciones</label><textarea id="observaciones" name="observaciones" rows="5" placeholder="Cuéntanos un poco más sobre tu consulta..."></textarea></div>
+            <div class="form-field"><label for="archivos">Adjuntar archivos (opcional)</label><input type="file" id="archivos" name="archivos" multiple><p class="field-hint">Puedes seleccionar uno o varios documentos si necesitas aportar información adicional.</p></div>
+            <div class="form-actions"><button class="button" type="submit">Enviar formulario <span aria-hidden="true">↗</span></button><button class="button button--outline" type="reset">Restablecer</button></div>
+            <p class="form-disclaimer">Demostración académica: la validación es nativa de HTML. El envío y la recepción de datos y archivos requieren un servidor. Utiliza datos ficticios para las pruebas.</p>
+          </fieldset></form>
+      </section>
+
+      <aside class="contact-sidebar" aria-label="Información de la academia"><div class="sidebar-panel"><span class="sidebar-panel__icon" aria-hidden="true">✦</span><h2>Las buenas ideas empiezan con un mensaje.</h2><p>No importa si nunca has programado. Te ayudamos a encontrar tu punto de partida.</p><div class="sidebar-divider"></div><h3>Dónde estamos</h3><address>Calle Pixel, 16<br>41020 Sevilla, España</address><h3>Horario de clases</h3><p>Lunes a viernes<br>16:00 - 20:30 h</p><a class="sidebar-link" href="index.html#horarios">Ver horario completo <span aria-hidden="true">→</span></a></div></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container site-footer__inner"><div class="site-footer__left"><a class="footer-brand" href="index.html">JOYSTICK<span> ACADEMY</span></a><p>Calle Pixel, 16 · 41020 Sevilla, España</p><p class="footer-note">Proyecto académico · Lenguajes de Marcas</p></div><div class="site-footer__right"><strong>Dirección de la academia</strong><p>Francisco Camello · <a href="mailto:francisco@example.com">francisco@example.com</a></p><p>Priscila dos Santos · <a href="mailto:priscila.dossantos@mpeforma.com">priscila.dossantos@mpeforma.com</a></p><p>Axel Gabriel Bartolomei · <a href="mailto:axel.bartolomei@mpeforma.com">axel.bartolomei@mpeforma.com</a></p></div></div></footer>
+</body>
+</html>
